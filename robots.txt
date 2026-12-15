@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tucbx561.github.io/sitemap.xml
